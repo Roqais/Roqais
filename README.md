@@ -1,16 +1,28 @@
-## Hi there 👋
+# Roqais Mahmood
 
-<!--
-**Roqais/Roqais** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-stack and AI engineer building Arabic and English products with TypeScript and Python.**
 
-Here are some ideas to get you started:
+I build web platforms end to end, and add AI where it solves a real problem: document search, question answering and tutoring.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+Most of my work is for clients and under NDA, so the code is private. Here is what I have built, without client names.
+
+- **Government document assistant:** a retrieval-augmented generation (RAG) system for working with official documents.
+- **AI tutor for the Saudi market:** a learning product built on large language models.
+- **Booking platform:** a full-stack web application for managing bookings.
+
+## My own product
+
+- **[Brainova](https://brainova.pk):** I build and run both the frontend and the backend. It has real users, so the code stays private.
+
+## Tech stack
+
+- **Languages:** TypeScript, JavaScript, Python
+- **Frontend:** React, Tailwind CSS
+- **Backend:** Node.js, Express, MongoDB
+- **AI:** RAG pipelines, LLM integration
+
+## Working together
+
+I can walk through the architecture and decisions behind my projects in an interview, within the limits of my NDAs.
