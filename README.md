@@ -4,17 +4,17 @@
 
 I build web platforms end to end, and add AI where it solves a real problem: document search, question answering and tutoring.
 
-## Selected work
-
-Most of my work is for clients and under NDA, so the code is private. Here is what I have built, without client names.
-
-- **Government document assistant:** a retrieval-augmented generation (RAG) system for working with official documents.
-- **AI tutor for the Saudi market:** a learning product built on large language models.
-- **Booking platform:** a full-stack web application for managing bookings.
-
 ## My own product
 
-- **[Brainova](https://brainova.pk):** I build and run both the frontend and the backend. It has real users, so the code stays private.
+- **[Brainova](https://brainova.pk):** built solo, from idea to paying customers, and now at 1,000+ users. I run both the frontend and the backend.
+
+## Selected client work
+
+This work is under NDA, so the code is private and clients are not named.
+
+- **Government AI assistant:** a retrieval-augmented generation (RAG) pipeline that raised the number of items flagged from 20–40 a day to 300–400.
+- **Hotel booking platform (in development):** a bilingual Arabic and English web app, designed to cut hours of WhatsApp back-and-forth per booking to minutes. Planned launch with 15–20 hotels across 4 cities.
+- **AI tutor for the Saudi market:** a learning product built on large language models.
 
 ## Tech stack
 
